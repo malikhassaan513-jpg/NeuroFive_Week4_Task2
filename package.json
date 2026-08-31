@@ -1,0 +1,31 @@
+{
+  "name": "neurofive-week4-task2",
+  "version": "1.0.0",
+  "description": "Roles & Permissions API with role-based guards (403 vs 401), JWT auth, and owner/admin post protection - Week 4 Task 2 for NeuroFive Internship",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node src/seeders/seed.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malikhassaan513-jpg/NeuroFive_Week4_Task2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/malikhassaan513-jpg/NeuroFive_Week4_Task2/issues"
+  },
+  "homepage": "https://github.com/malikhassaan513-jpg/NeuroFive_Week4_Task2#readme",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "joi": "^18.2.5",
+    "jsonwebtoken": "^9.0.3",
+    "uuid": "^14.0.2"
+  }
+}
